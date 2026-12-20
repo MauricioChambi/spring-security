@@ -18,11 +18,4 @@ public class UsuarioService {
         this.passwordEncoder = passwordEncoder;
     }
 
-    public void guardarUsuario() {
-        Usuario usuario = new Usuario();
-        usuario.setUsername("nando");
-        String password = passwordEncoder.encode("delgado");
-        usuario.setPassword(password);
-        usuarioRepository.save(usuario);
-    }
 }

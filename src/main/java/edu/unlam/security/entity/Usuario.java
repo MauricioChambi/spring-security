@@ -16,6 +16,8 @@ public class Usuario {
     @Column(name = "password")
     @Getter @Setter
     private String password;
+    @Getter @Setter
+    private String rol;
 }
 
 
